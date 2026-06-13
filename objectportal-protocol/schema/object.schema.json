@@ -1,0 +1,58 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://objectportal.com/schema/object.schema.json",
+  "title": "ObjectPortal Object",
+  "type": "object",
+  "required": [
+    "id",
+    "address",
+    "type",
+    "label",
+    "state"
+  ],
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "address": {
+      "type": "string",
+      "pattern": "^/o/"
+    },
+    "type": {
+      "type": "string"
+    },
+    "label": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "state": {
+      "type": "object"
+    },
+    "tasks": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "permissions": {
+      "$ref": "permission.schema.json"
+    },
+    "provenance": {
+      "type": "array",
+      "items": {
+        "$ref": "trailstate-link.schema.json"
+      }
+    },
+    "residue": {
+      "type": "array",
+      "items": {
+        "$ref": "residue.schema.json"
+      }
+    },
+    "updated_at": {
+      "type": "string"
+    }
+  }
+}

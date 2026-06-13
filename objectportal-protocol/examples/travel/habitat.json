@@ -1,0 +1,30 @@
+{
+  "id": "travel-habitat-curacao",
+  "label": "Curaçao Travel Habitat",
+  "description": "A temporary object cluster for coordinating travel preparation through addressable objects.",
+  "objects": [
+    "/o/trip/curacao",
+    "/o/passport",
+    "/o/suitcase",
+    "/o/clothing/hot-weather",
+    "/o/plants",
+    "/o/fridge",
+    "/o/calendar"
+  ],
+  "agents": [
+    "travel-agent",
+    "packing-agent",
+    "calendar-agent",
+    "home-agent"
+  ],
+  "shared_context": {
+    "goal": "reduce travel stress through object-addressed preparation",
+    "human_confirmation_required": true
+  },
+  "governance": {
+    "reversible": true,
+    "audit_required": true,
+    "write_requires_confirmation": true
+  },
+  "updated_at": "2026-06-13T00:00:00Z"
+}

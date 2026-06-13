@@ -1,0 +1,27 @@
+{
+  "id": "passport",
+  "address": "/o/passport",
+  "type": "travel_document",
+  "label": "Passport",
+  "description": "Travel document object for expiry checks and trip readiness.",
+  "state": {
+    "status": "active",
+    "expiry_date": "2029-04-12",
+    "minimum_validity_months_required": 6
+  },
+  "tasks": [
+    "check expiry before international travel"
+  ],
+  "permissions": {
+    "read": true,
+    "write": false,
+    "share": false,
+    "requires_confirmation": true,
+    "allowed_agents": [
+      "travel-agent"
+    ]
+  },
+  "provenance": [],
+  "residue": [],
+  "updated_at": "2026-06-13T00:00:00Z"
+}

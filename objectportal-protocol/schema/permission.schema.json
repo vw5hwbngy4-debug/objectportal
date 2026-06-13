@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://objectportal.com/schema/permission.schema.json",
+  "title": "ObjectPortal Permissions",
+  "type": "object",
+  "properties": {
+    "read": {
+      "type": "boolean"
+    },
+    "write": {
+      "type": "boolean"
+    },
+    "share": {
+      "type": "boolean"
+    },
+    "requires_confirmation": {
+      "type": "boolean"
+    },
+    "allowed_agents": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "blocked_agents": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}

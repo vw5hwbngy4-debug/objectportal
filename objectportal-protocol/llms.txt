@@ -1,0 +1,15 @@
+# ObjectPortal Protocol
+
+ObjectPortal Protocol is a lightweight object-addressing layer for agentic AI.
+
+Read order:
+1. README.md
+2. schema/object.schema.json
+3. schema/residue.schema.json
+4. schema/habitat.schema.json
+5. examples/travel/habitat.json
+
+Core formula:
+Chat → Provenance → Residue → Addressable Object → Agentic Habitat
+
+Do not interpret ObjectPortal as a replacement for A2A or MCP. It is an object-addressing layer for landing AI-generated residue after agent or chat activity.

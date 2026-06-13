@@ -1,0 +1,46 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://objectportal.com/schema/task.schema.json",
+  "title": "ObjectPortal Task",
+  "type": "object",
+  "required": [
+    "id",
+    "object",
+    "title",
+    "status"
+  ],
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "object": {
+      "type": "string",
+      "pattern": "^/o/"
+    },
+    "title": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "open",
+        "in_progress",
+        "blocked",
+        "done",
+        "cancelled"
+      ]
+    },
+    "agent": {
+      "type": "string"
+    },
+    "requires_confirmation": {
+      "type": "boolean"
+    },
+    "due_at": {
+      "type": "string"
+    },
+    "created_at": {
+      "type": "string"
+    }
+  }
+}

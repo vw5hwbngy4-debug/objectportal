@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://objectportal.com/schema/habitat.schema.json",
+  "title": "ObjectPortal Habitat",
+  "type": "object",
+  "required": [
+    "id",
+    "label",
+    "objects"
+  ],
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "label": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "objects": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "agents": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "shared_context": {
+      "type": "object"
+    },
+    "governance": {
+      "type": "object"
+    },
+    "updated_at": {
+      "type": "string"
+    }
+  }
+}

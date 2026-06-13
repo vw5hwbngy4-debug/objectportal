@@ -1,0 +1,20 @@
+{
+  "name": "ObjectPortal Protocol",
+  "version": "0.1",
+  "url": "https://objectportal.com/",
+  "definition": "A lightweight object-addressing layer for agentic AI.",
+  "core_formula": "Chat \u2192 Provenance \u2192 Residue \u2192 Addressable Object \u2192 Agentic Habitat",
+  "schemas": [
+    "schema/object.schema.json",
+    "schema/residue.schema.json",
+    "schema/habitat.schema.json",
+    "schema/task.schema.json",
+    "schema/permission.schema.json",
+    "schema/trailstate-link.schema.json"
+  ],
+  "examples": [
+    "examples/travel/",
+    "examples/ps5/",
+    "examples/fridge/"
+  ]
+}

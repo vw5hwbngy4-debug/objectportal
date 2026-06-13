@@ -1,0 +1,28 @@
+{
+  "id": "fridge",
+  "address": "/o/fridge",
+  "type": "appliance",
+  "label": "Fridge",
+  "description": "Home food-state object for groceries, pre-travel clearing and post-travel restock.",
+  "state": {
+    "status": "unknown",
+    "travel_mode": false
+  },
+  "tasks": [
+    "check perishables before travel",
+    "prepare post-travel restock list"
+  ],
+  "permissions": {
+    "read": true,
+    "write": true,
+    "share": false,
+    "requires_confirmation": true,
+    "allowed_agents": [
+      "home-agent",
+      "grocery-agent"
+    ]
+  },
+  "provenance": [],
+  "residue": [],
+  "updated_at": "2026-06-13T00:00:00Z"
+}

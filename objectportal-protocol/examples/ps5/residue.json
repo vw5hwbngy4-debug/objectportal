@@ -1,0 +1,15 @@
+{
+  "id": "residue-ps5-001",
+  "source": "chat",
+  "summary": "PS5 may need release monitoring while user is away.",
+  "landed_on": "/o/ps5",
+  "related_objects": [
+    "/o/trip/curacao"
+  ],
+  "tasks_created": [
+    "check game releases during travel window"
+  ],
+  "provenance_url": "",
+  "confidence": 0.7,
+  "created_at": "2026-06-13T00:00:00Z"
+}

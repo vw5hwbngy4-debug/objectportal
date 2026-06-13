@@ -1,0 +1,22 @@
+{
+  "id": "residue-trip-curacao-001",
+  "source": "chat",
+  "summary": "User wants to reduce travel stress by landing trip context on passport, suitcase, clothing, plants, fridge and calendar objects.",
+  "landed_on": "/o/trip/curacao",
+  "related_objects": [
+    "/o/passport",
+    "/o/suitcase",
+    "/o/clothing/hot-weather",
+    "/o/plants",
+    "/o/fridge"
+  ],
+  "tasks_created": [
+    "check passport expiry",
+    "prepare packing list",
+    "prepare plant care reminder",
+    "prepare fridge state"
+  ],
+  "provenance_url": "https://trailstate.org/?r=o-www-o,ovvv-o,q-vvv-p,n-vvv-n,0-vvv-0,p-vvv-q,o-mmm-o,u-vvv-u&topic=objectportal-travel",
+  "confidence": 0.82,
+  "created_at": "2026-06-13T00:00:00Z"
+}

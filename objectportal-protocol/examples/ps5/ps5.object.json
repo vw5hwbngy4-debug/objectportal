@@ -1,0 +1,29 @@
+{
+  "id": "ps5",
+  "address": "/o/ps5",
+  "type": "device",
+  "label": "PlayStation 5",
+  "description": "Game device object with game releases, companion play residue, saves and progression context.",
+  "state": {
+    "status": "owned",
+    "active_game": null,
+    "watch_releases": true
+  },
+  "tasks": [
+    "check relevant releases during travel",
+    "save companion play residue",
+    "track game context"
+  ],
+  "permissions": {
+    "read": true,
+    "write": true,
+    "share": false,
+    "requires_confirmation": true,
+    "allowed_agents": [
+      "game-agent"
+    ]
+  },
+  "provenance": [],
+  "residue": [],
+  "updated_at": "2026-06-13T00:00:00Z"
+}

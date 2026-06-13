@@ -1,0 +1,30 @@
+{
+  "id": "suitcase",
+  "address": "/o/suitcase",
+  "type": "container",
+  "label": "Suitcase",
+  "description": "Packing object for trips.",
+  "state": {
+    "status": "empty",
+    "current_trip": "/o/trip/curacao",
+    "packing_profile": "hot-weather"
+  },
+  "tasks": [
+    "generate packing list",
+    "check charger",
+    "check clothing",
+    "check toiletries"
+  ],
+  "permissions": {
+    "read": true,
+    "write": true,
+    "share": false,
+    "requires_confirmation": true,
+    "allowed_agents": [
+      "packing-agent"
+    ]
+  },
+  "provenance": [],
+  "residue": [],
+  "updated_at": "2026-06-13T00:00:00Z"
+}

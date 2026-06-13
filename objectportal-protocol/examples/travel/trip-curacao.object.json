@@ -1,0 +1,37 @@
+{
+  "id": "trip-curacao-2026",
+  "address": "/o/trip/curacao",
+  "type": "trip",
+  "label": "Curaçao Trip",
+  "description": "A travel object that coordinates passport, suitcase, clothing, plants, fridge, calendar and boarding pass context.",
+  "state": {
+    "destination": "Curaçao",
+    "status": "planning",
+    "departure_date": null,
+    "return_date": null,
+    "weather_profile": "hot",
+    "stress_state": "planning_uncertainty",
+    "reversibility_goal": "reduce forgotten-task risk"
+  },
+  "tasks": [
+    "check passport validity",
+    "create suitcase packing list",
+    "check hot-weather clothing",
+    "plan plant watering",
+    "prepare fridge before departure"
+  ],
+  "permissions": {
+    "read": true,
+    "write": false,
+    "share": false,
+    "requires_confirmation": true,
+    "allowed_agents": [
+      "travel-agent",
+      "packing-agent",
+      "calendar-agent"
+    ]
+  },
+  "provenance": [],
+  "residue": [],
+  "updated_at": "2026-06-13T00:00:00Z"
+}
